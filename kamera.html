@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamera - Smart Campus</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+
+<aside class="sidebar">
+    <div class="brand">
+        <div class="brand-logo">SC</div>
+        <div class="brand-text">
+            <span class="brand-name">SMART CAMPUS</span>
+            <span class="brand-subtitle">People Analytics</span>
+        </div>
+    </div>
+
+    <nav>
+        <div class="menu-title">MENU UTAMA</div>
+        <a class="menu-link" href="../index.html">⌂ <span>Dashboard</span></a>
+
+        <div class="menu-title">MONITORING</div>
+        <a class="menu-link" href="gedung.html">▦ <span>Gedung</span></a>
+        <a class="menu-link" href="counting.html">♙ <span>Counting</span></a>
+        <a class="menu-link active" href="kamera.html">▣ <span>Kamera</span></a>
+
+        <div class="menu-title">ANALISIS</div>
+        <a class="menu-link" href="statistik.html">◔ <span>Statistik</span></a>
+
+        <div class="menu-title">LAPORAN</div>
+        <a class="menu-link" href="laporan.html">▤ <span>Laporan</span></a>
+    </nav>
+
+    <div class="sidebar-footer">
+        Smart Campus System<br>
+        Version 2.0.0
+    </div>
+</aside>
+
+
+<main class="main">
+    <header class="topbar">
+        <div>
+            <h1 class="page-title">Kamera</h1>
+            <p class="page-description">Daftar sumber kamera dan status koneksi RTSP.</p>
+        </div>
+        <input class="search-box" type="text" placeholder="Cari data...">
+    </header>
+
+
+<section class="cards">
+    <article class="stat-card">
+        <div class="stat-icon icon-green">●</div>
+        <span class="stat-label">Kamera Online</span>
+        <strong class="stat-value">3</strong>
+        <span class="stat-note">Aktif</span>
+    </article>
+    <article class="stat-card">
+        <div class="stat-icon icon-orange">●</div>
+        <span class="stat-label">Kamera Offline</span>
+        <strong class="stat-value">1</strong>
+        <span class="stat-note">Perlu pengecekan</span>
+    </article>
+    <article class="stat-card">
+        <div class="stat-icon icon-purple">▣</div>
+        <span class="stat-label">Total Kamera</span>
+        <strong class="stat-value">4</strong>
+        <span class="stat-note">Sumber RTSP</span>
+    </article>
+</section>
+
+<section class="camera-grid">
+    <article class="camera-card">
+        <div class="camera-card-screen">RTSP STREAM<br><strong>CAM-01</strong></div>
+        <div class="camera-card-info"><h3>CAM-01 - Gedung A Lobby</h3><p>People counting aktif</p><span class="badge badge-online">Online</span></div>
+    </article>
+    <article class="camera-card">
+        <div class="camera-card-screen">RTSP STREAM<br><strong>CAM-02</strong></div>
+        <div class="camera-card-info"><h3>CAM-02 - Gedung B Lobby</h3><p>People counting aktif</p><span class="badge badge-online">Online</span></div>
+    </article>
+    <article class="camera-card">
+        <div class="camera-card-screen">RTSP STREAM<br><strong>CAM-03</strong></div>
+        <div class="camera-card-info"><h3>CAM-03 - Perpustakaan</h3><p>People counting aktif</p><span class="badge badge-online">Online</span></div>
+    </article>
+    <article class="camera-card">
+        <div class="camera-card-screen">NO SIGNAL<br><strong>CAM-04</strong></div>
+        <div class="camera-card-info"><h3>CAM-04 - Laboratorium</h3><p>Sumber kamera belum tersedia</p><span class="badge badge-offline">Offline</span></div>
+    </article>
+</section>
+
+
+</main>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Smart Campus</title>
+    
+    <!-- Panggil file CSS Utama -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Panggil Library Chart.js via CDN agar grafik bisa muncul -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- ==========================================
+         SIDEBAR MENU
+         ========================================== -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-logo">SC</div>
+            <div class="brand-text">
+                <span class="brand-name">SMART CAMPUS</span>
+                <span class="brand-subtitle">People Analytics</span>
+            </div>
+        </div>
+
+        <div class="menu-title">MENU UTAMA</div>
+        <a href="index.html" class="menu-link active">
+            <span>🏠</span> <span>Dashboard</span>
+        </a>
+
+        <div class="menu-title">MONITORING</div>
+        <a href="pages/gedung.html" class="menu-link">
+            <span>🏢</span> <span>Gedung</span>
+        </a>
+        <a href="pages/counting.html" class="menu-link">
+            <span>👥</span> <span>Counting</span>
+        </a>
+        <a href="pages/kamera.html" class="menu-link">
+            <span>📹</span> <span>Kamera</span>
+        </a>
+
+        <div class="menu-title">ANALISIS</div>
+        <a href="pages/statistik.html" class="menu-link">
+            <span>📊</span> <span>Statistik</span>
+        </a>
+
+        <div class="menu-title">LAPORAN</div>
+        <a href="pages/laporan.html" class="menu-link">
+            <span>📑</span> <span>Laporan</span>
+        </a>
+
+        <div class="sidebar-footer">
+            Smart Campus System v3.0
+        </div>
+    </aside>
+
+    <!-- ==========================================
+         MAIN CONTENT
+         ========================================== -->
+    <main class="main">
+        
+        <!-- HEADER / TOPBAR -->
+        <header class="topbar">
+            <div>
+                <h1 class="page-title">Dashboard</h1>
+                <p class="page-description">Monitoring pergerakan dan aktivitas orang di area kampus.</p>
+            </div>
+            
+            <!-- Filter Gedung / Lokasi -->
+            <div class="filters">
+                <select id="buildingFilter" class="select-control">
+                    <option value="all">Semua Gedung</option>
+                    <option value="gedung-a">Gedung A</option>
+                    <option value="gedung-b">Gedung B</option>
+                    <option value="gedung-c">Gedung C</option>
+                    <option value="gedung-d">Gedung D</option>
+                    <option value="gedung-e">Gedung E</option>
+                    <option value="perpustakaan">Perpustakaan Pusat</option>
+                    <option value="kantin">Kantin Pusat</option>
+                    <option value="student-center">Student Center</option>
+                </select>
+            </div>
+        </header>
+
+        <!-- STATISTIC CARDS -->
+        <div class="cards">
+            <div class="stat-card">
+                <div class="stat-icon icon-purple">👥</div>
+                <span class="stat-label">Total Hari Ini</span>
+                <strong class="stat-value">0</strong>
+                <span class="stat-note positive">↑ 12.4% dari kemarin</span>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon icon-blue">📥</div>
+                <span class="stat-label">Orang Masuk</span>
+                <strong class="stat-value">0</strong>
+                <span class="stat-note positive">↑ 8.2% hari ini</span>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon icon-orange">📤</div>
+                <span class="stat-label">Orang Keluar</span>
+                <strong class="stat-value">0</strong>
+                <span class="stat-note">Aktivitas normal</span>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon icon-green">🔥</div>
+                <span class="stat-label">Area Teramai</span>
+                <strong class="stat-value">-</strong>
+                <span class="stat-note">Berdasarkan deteksi</span>
+            </div>
+        </div>
+
+        <!-- CHARTS & PANELS -->
+        <div class="dashboard-grid">
+            
+            <!-- PANEL KIRI: GRAFIK AKTIVITAS (LINE CHART) -->
+            <div class="panel">
+                <div class="panel-header">
+                    <div>
+                        <h3 class="panel-title">Aktivitas Counting</h3>
+                        <p class="panel-description">Jumlah orang terdeteksi per waktu</p>
+                    </div>
+                    
+                    <!-- Filter Waktu (Hari ini, 7 Hari, 30 Hari) -->
+                    <select id="timeFilter" class="select-control">
+                        <option value="today">Hari ini</option>
+                        <option value="week">7 Hari</option>
+                        <option value="month">30 Hari</option>
+                    </select>
+                </div>
+                <div>
+                    <canvas id="activityChart" style="height: 300px;"></canvas>
+                </div>
+            </div>
+
+            <!-- PANEL KANAN: DISTRIBUSI AREA (DONUT CHART) -->
+            <div class="panel">
+                <div class="panel-header">
+                    <div>
+                        <h3 class="panel-title">Distribusi Area</h3>
+                        <p class="panel-description">Aktivitas berdasarkan lokasi</p>
+                    </div>
+                </div>
+                <div>
+                    <canvas id="areaChart" style="height: 300px;"></canvas>
+                </div>
+            </div>
+
+            <!-- PANEL BAWAH KIRI: LIVE COUNTING (OPSIONAL) -->
+            <div class="panel">
+                <div class="panel-header">
+                    <h3 class="panel-title">Live Counting Kamera</h3>
+                    <span class="badge badge-online">● LIVE</span>
+                </div>
+                <div class="live-wrapper">
+                    <div class="live-number">
+                        <small>Deteksi Aktif</small>
+                        <strong>42</strong>
+                        <span class="status-online">Sistem Normal</span>
+                    </div>
+                    <div class="camera-screen">
+                        <strong>Kamera Pintu Utama</strong>
+                        (Simulasi Video)
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Panggil file JavaScript utama di paling bawah sebelum body ditutup -->
+    <script src="js/dashboard.js"></script>
+    
+</body>
+</html>

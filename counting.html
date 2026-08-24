@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counting - Smart Campus</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+
+<aside class="sidebar">
+    <div class="brand">
+        <div class="brand-logo">SC</div>
+        <div class="brand-text">
+            <span class="brand-name">SMART CAMPUS</span>
+            <span class="brand-subtitle">People Analytics</span>
+        </div>
+    </div>
+
+    <nav>
+        <div class="menu-title">MENU UTAMA</div>
+        <a class="menu-link" href="../index.html">⌂ <span>Dashboard</span></a>
+
+        <div class="menu-title">MONITORING</div>
+        <a class="menu-link" href="gedung.html">▦ <span>Gedung</span></a>
+        <a class="menu-link active" href="counting.html">♙ <span>Counting</span></a>
+        <a class="menu-link" href="kamera.html">▣ <span>Kamera</span></a>
+
+        <div class="menu-title">ANALISIS</div>
+        <a class="menu-link" href="statistik.html">◔ <span>Statistik</span></a>
+
+        <div class="menu-title">LAPORAN</div>
+        <a class="menu-link" href="laporan.html">▤ <span>Laporan</span></a>
+    </nav>
+
+    <div class="sidebar-footer">
+        Smart Campus System<br>
+        Version 2.0.0
+    </div>
+</aside>
+
+
+<main class="main">
+    <header class="topbar">
+        <div>
+            <h1 class="page-title">Counting</h1>
+            <p class="page-description">Monitoring jumlah orang masuk dan keluar secara realtime.</p>
+        </div>
+        <input class="search-box" type="text" placeholder="Cari data...">
+    </header>
+
+
+<section class="cards">
+    <article class="stat-card">
+        <div class="stat-icon icon-blue">↗</div>
+        <span class="stat-label">Orang Masuk</span>
+        <strong class="stat-value">2.371</strong>
+        <span class="stat-note positive">Hari ini</span>
+    </article>
+    <article class="stat-card">
+        <div class="stat-icon icon-green">↙</div>
+        <span class="stat-label">Orang Keluar</span>
+        <strong class="stat-value">1.915</strong>
+        <span class="stat-note">Hari ini</span>
+    </article>
+    <article class="stat-card">
+        <div class="stat-icon icon-purple">♙</div>
+        <span class="stat-label">Total Counting</span>
+        <strong class="stat-value">4.286</strong>
+        <span class="stat-note">Semua kamera</span>
+    </article>
+</section>
+
+<section class="panel">
+    <div class="panel-header">
+        <div>
+            <h2 class="panel-title">Live People Counting</h2>
+            <p class="panel-description">Hasil counting dari kamera yang aktif</p>
+        </div>
+        <span class="badge badge-online">● LIVE</span>
+    </div>
+
+    <div class="live-wrapper">
+        <div class="camera-screen">
+            RTSP CAMERA STREAM
+            <strong>CAM-01 / GEDUNG A</strong>
+        </div>
+        <div class="live-number">
+            <small>Orang terdeteksi</small>
+            <strong>37</strong>
+            <small>Status kamera</small>
+            <span class="status-online">Online</span>
+        </div>
+    </div>
+</section>
+
+<section class="panel" style="margin-top:20px;">
+    <div class="panel-header">
+        <div>
+            <h2 class="panel-title">Riwayat Counting</h2>
+            <p class="panel-description">Data per jam dari sistem counting</p>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr><th>Waktu</th><th>Masuk</th><th>Keluar</th><th>Total Aktivitas</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>07:00</td><td>85</td><td>42</td><td>127</td></tr>
+                <tr><td>08:00</td><td>240</td><td>115</td><td>355</td></tr>
+                <tr><td>09:00</td><td>420</td><td>190</td><td>610</td></tr>
+                <tr><td>10:00</td><td>530</td><td>240</td><td>770</td></tr>
+                <tr><td>11:00</td><td>450</td><td>220</td><td>670</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
+</main>
+</body>
+</html>

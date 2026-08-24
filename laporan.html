@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan - Smart Campus</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+
+<aside class="sidebar">
+    <div class="brand">
+        <div class="brand-logo">SC</div>
+        <div class="brand-text">
+            <span class="brand-name">SMART CAMPUS</span>
+            <span class="brand-subtitle">People Analytics</span>
+        </div>
+    </div>
+
+    <nav>
+        <div class="menu-title">MENU UTAMA</div>
+        <a class="menu-link" href="../index.html">⌂ <span>Dashboard</span></a>
+
+        <div class="menu-title">MONITORING</div>
+        <a class="menu-link" href="gedung.html">▦ <span>Gedung</span></a>
+        <a class="menu-link" href="counting.html">♙ <span>Counting</span></a>
+        <a class="menu-link" href="kamera.html">▣ <span>Kamera</span></a>
+
+        <div class="menu-title">ANALISIS</div>
+        <a class="menu-link" href="statistik.html">◔ <span>Statistik</span></a>
+
+        <div class="menu-title">LAPORAN</div>
+        <a class="menu-link active" href="laporan.html">▤ <span>Laporan</span></a>
+    </nav>
+
+    <div class="sidebar-footer">
+        Smart Campus System<br>
+        Version 2.0.0
+    </div>
+</aside>
+
+
+<main class="main">
+    <header class="topbar">
+        <div>
+            <h1 class="page-title">Laporan</h1>
+            <p class="page-description">Laporan harian, mingguan, dan bulanan aktivitas people counting.</p>
+        </div>
+        <input class="search-box" type="text" placeholder="Cari data...">
+    </header>
+
+
+<section class="cards">
+    <article class="stat-card">
+        <div class="stat-icon icon-purple">▤</div>
+        <span class="stat-label">Pengunjung Mingguan</span>
+        <strong class="stat-value">27.842</strong>
+        <span class="stat-note positive">↑ 9,8%</span>
+    </article>
+    <article class="stat-card">
+        <div class="stat-icon icon-blue">♙</div>
+        <span class="stat-label">Rata-rata / Hari</span>
+        <strong class="stat-value">3.977</strong>
+        <span class="stat-note">orang</span>
+    </article>
+    <article class="stat-card">
+        <div class="stat-icon icon-orange">◷</div>
+        <span class="stat-label">Jam Teramai</span>
+        <strong class="stat-value">09–11</strong>
+        <span class="stat-note">pagi</span>
+    </article>
+</section>
+
+<section class="panel">
+    <div class="panel-header">
+        <div>
+            <h2 class="panel-title">Generate Laporan</h2>
+            <p class="panel-description">Laporan dapat dibuat berdasarkan periode yang dipilih</p>
+        </div>
+    </div>
+
+    <div class="filters">
+        <select class="select-control">
+            <option>Harian</option>
+            <option>Mingguan</option>
+            <option>Bulanan</option>
+        </select>
+        <input class="date-control" type="date">
+        <input class="date-control" type="date">
+        <button class="primary-button" onclick="alert('Fitur generate laporan siap dihubungkan ke backend.')">Generate</button>
+        <button class="primary-button" onclick="alert('Export PDF dapat diintegrasikan pada tahap backend.')">Download PDF</button>
+    </div>
+
+    <h2 class="panel-title">Ringkasan Mingguan</h2>
+
+    <div class="table-wrapper">
+        <table class="data-table">
+            <thead>
+                <tr>
+                    <th>Area</th>
+                    <th>Total Pengunjung</th>
+                    <th>Rata-rata / Hari</th>
+                    <th>Jam Teramai</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Gedung A</td><td>8.420</td><td>1.203</td><td>09:00–11:00</td></tr>
+                <tr><td>Gedung B</td><td>6.810</td><td>973</td><td>10:00–12:00</td></tr>
+                <tr><td>Perpustakaan</td><td>7.120</td><td>1.017</td><td>09:00–10:00</td></tr>
+                <tr><td>Laboratorium</td><td>5.492</td><td>785</td><td>10:00–11:00</td></tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
+</main>
+</body>
+</html>
